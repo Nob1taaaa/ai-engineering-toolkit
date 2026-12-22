@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="722" viewBox="0 0 1080 722" role="img" aria-labelledby="title desc">
+<title id="title">AI Engineering Toolkit capability map</title>
+<desc id="desc">Six areas: discover models and data, build a baseline, fine-tune models, add RAG and agents, evaluate and optimize, package and deploy. Choose capabilities based on project requirements.</desc>
+<rect width="1080" height="722" rx="24" fill="#0C1422"/>
+<rect x="1" y="1" width="1078" height="720" rx="23" fill="none" stroke="#34455C"/>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+<text x="38" y="43" fill="#90ADD3" font-size="17" font-weight="700" letter-spacing="2">AI ENGINEERING TOOLKIT</text>
+<text x="38" y="89" fill="#F4F7FC" font-size="38" font-weight="750">Your AI project, mapped.</text>
+<text x="38" y="123" fill="#B9C8DA" font-size="21">Choose the right model, capabilities and engineering tools for the job.</text>
+<path d="M38 145H1042" stroke="#34455C"/>
+<g transform="translate(38 169)">
+<rect width="488" height="142" rx="16" fill="#172336" stroke="#34455C"/>
+<rect x="0" y="20" width="5" height="100" rx="2.5" fill="#60A5FA"/>
+<rect x="20" y="18" width="43" height="30" rx="7" fill="#60A5FA" fill-opacity=".14"/>
+<text x="41.5" y="39" text-anchor="middle" font-size="17" font-weight="700" fill="#60A5FA">01</text>
+<text x="78" y="41" font-size="27" font-weight="700" fill="#F4F7FC">Discover models &amp; data</text>
+<text x="22" y="83" font-size="20" font-weight="600" fill="#60A5FA">Model Hub · Datasets · Spaces</text>
+<text x="22" y="114" font-size="19" fill="#B9C8DA">Model cards, licenses &amp; hardware fit</text>
+</g>
+<g transform="translate(554 169)">
+<rect width="488" height="142" rx="16" fill="#172336" stroke="#34455C"/>
+<rect x="0" y="20" width="5" height="100" rx="2.5" fill="#60A5FA"/>
+<rect x="20" y="18" width="43" height="30" rx="7" fill="#60A5FA" fill-opacity=".14"/>
+<text x="41.5" y="39" text-anchor="middle" font-size="17" font-weight="700" fill="#60A5FA">02</text>
+<text x="78" y="41" font-size="27" font-weight="700" fill="#F4F7FC">Build a baseline</text>
+<text x="22" y="83" font-size="20" font-weight="600" fill="#60A5FA">Transformers · Tokenizers · Diffusers</text>
+<text x="22" y="114" font-size="19" fill="#B9C8DA">Text, vision, audio &amp; generation</text>
+</g>
+<g transform="translate(38 328)">
+<rect width="488" height="142" rx="16" fill="#172336" stroke="#34455C"/>
+<rect x="0" y="20" width="5" height="100" rx="2.5" fill="#F4C95D"/>
+<rect x="20" y="18" width="43" height="30" rx="7" fill="#F4C95D" fill-opacity=".14"/>
+<text x="41.5" y="39" text-anchor="middle" font-size="17" font-weight="700" fill="#F4C95D">03</text>
+<text x="78" y="41" font-size="27" font-weight="700" fill="#F4F7FC">Fine-tune models</text>
+<text x="22" y="83" font-size="20" font-weight="600" fill="#F4C95D">PEFT · LoRA · TRL · Accelerate</text>
+<text x="22" y="114" font-size="19" fill="#B9C8DA">Adapt models using your own data</text>
+</g>
+<g transform="translate(554 328)">
+<rect width="488" height="142" rx="16" fill="#172336" stroke="#34455C"/>
+<rect x="0" y="20" width="5" height="100" rx="2.5" fill="#F4C95D"/>
+<rect x="20" y="18" width="43" height="30" rx="7" fill="#F4C95D" fill-opacity=".14"/>
+<text x="41.5" y="39" text-anchor="middle" font-size="17" font-weight="700" fill="#F4C95D">04</text>
+<text x="78" y="41" font-size="27" font-weight="700" fill="#F4F7FC">Add AI capabilities</text>
+<text x="22" y="83" font-size="20" font-weight="600" fill="#F4C95D">Sentence Transformers · smolagents</text>
+<text x="22" y="114" font-size="19" fill="#B9C8DA">Embeddings, RAG &amp; tool-calling agents</text>
+</g>
+<g transform="translate(38 487)">
+<rect width="488" height="142" rx="16" fill="#172336" stroke="#34455C"/>
+<rect x="0" y="20" width="5" height="100" rx="2.5" fill="#6EE7B7"/>
+<rect x="20" y="18" width="43" height="30" rx="7" fill="#6EE7B7" fill-opacity=".14"/>
+<text x="41.5" y="39" text-anchor="middle" font-size="17" font-weight="700" fill="#6EE7B7">05</text>
+<text x="78" y="41" font-size="27" font-weight="700" fill="#F4F7FC">Evaluate &amp; optimize</text>
+<text x="22" y="83" font-size="20" font-weight="600" fill="#6EE7B7">Evaluate · LightEval · Optimum</text>
+<text x="22" y="114" font-size="19" fill="#B9C8DA">Quality, latency, memory &amp; quantization</text>
+</g>
+<g transform="translate(554 487)">
+<rect width="488" height="142" rx="16" fill="#172336" stroke="#34455C"/>
+<rect x="0" y="20" width="5" height="100" rx="2.5" fill="#6EE7B7"/>
+<rect x="20" y="18" width="43" height="30" rx="7" fill="#6EE7B7" fill-opacity=".14"/>
+<text x="41.5" y="39" text-anchor="middle" font-size="17" font-weight="700" fill="#6EE7B7">06</text>
+<text x="78" y="41" font-size="27" font-weight="700" fill="#F4F7FC">Package &amp; deploy</text>
+<text x="22" y="83" font-size="20" font-weight="600" fill="#6EE7B7">Gradio · Spaces · vLLM · llama.cpp</text>
+<text x="22" y="114" font-size="19" fill="#B9C8DA">Safetensors, GGUF &amp; inference APIs</text>
+</g>
+<rect x="38" y="660" width="1004" height="39" rx="10" fill="#1C2C41"/>
+<text x="540" y="686" text-anchor="middle" font-size="18" font-weight="600" fill="#DAE6F7">Start with a baseline · Add only what you need · Measure before deployment</text>
+</g>
+</svg>
