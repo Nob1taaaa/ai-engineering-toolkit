@@ -1,6 +1,8 @@
 # AI Engineering Toolkit
 
-My personal starting point for finding, selecting and running AI models in new projects.
+A reusable AI engineering handbook for finding, selecting, evaluating and running models in new projects. Designed for humans and AI coding agents. Contributions are welcome.
+
+**Using this repository with an AI assistant:** Share the repository and ask: “Read [AGENTS.md](AGENTS.md) first. Given my project requirements, recommend a model and explain trade-offs. Use the model catalog below, verify current model cards, and provide a minimal reproducible starter.”
 
 ## Official Hugging Face repositories
 
@@ -108,4 +110,4 @@ Use these pipeline tags with the Hub search example above:
 - [Hub SDK](https://huggingface.co/docs/huggingface_hub)
 - [Agents Course](https://huggingface.co/learn/agents-course/)
 
-For each new project: choose task → search model → check model card and license → test locally → benchmark and evaluate → deploy only when it works. For the 8 GB Mac, start with smaller models or quantized GGUFs; use free Colab when available for heavier experiments.
+For each new project: choose task → search model → check model card and license → test locally → benchmark and evaluate → deploy only when it works. For machines with 8 GB RAM, start with smaller models or quantized GGUFs; use free Colab when available for heavier experiments.
