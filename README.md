@@ -66,3 +66,46 @@ Verified in Colab: POSITIVE 99.99%, NEGATIVE 99.98% (confidence, not guaranteed 
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) — local GGUF inference.
 
 Keep API tokens and private data out of this repository. Download model weights only when required.
+
+
+## Hugging Face engineering library map
+
+| Stage | Repository | Use it for |
+|---|---|---|
+| Discovery | [Models](https://huggingface.co/models), [Datasets](https://huggingface.co/datasets), [Spaces](https://huggingface.co/spaces) | Browse models, datasets and live demos. |
+| Tokenization | [tokenizers](https://github.com/huggingface/tokenizers) | Tokenize text and train vocabularies. |
+| Embeddings and RAG | [sentence-transformers](https://github.com/huggingface/sentence-transformers) | Semantic search, similarity, and reranking. |
+| Fine-tuning | [PEFT](https://github.com/huggingface/peft), [TRL](https://github.com/huggingface/trl) | LoRA, supervised fine-tuning and preference training. |
+| Training hardware | [accelerate](https://github.com/huggingface/accelerate) | Device placement and distributed training. |
+| Optimization | [optimum](https://github.com/huggingface/optimum) | Optimize inference for supported hardware. |
+| Evaluation | [evaluate](https://github.com/huggingface/evaluate), [lighteval](https://github.com/huggingface/lighteval) | Metrics and LLM benchmarks. |
+| Weight format | [safetensors](https://github.com/huggingface/safetensors) | Store and load tensor weights. |
+| Agents | [smolagents](https://github.com/huggingface/smolagents) | Build tool-using AI agents. |
+| UI | [Gradio](https://github.com/gradio-app/gradio) | Build interactive model demos and Spaces. |
+| Serving | [Inference Providers](https://huggingface.co/docs/inference-providers/index), [vLLM](https://github.com/vllm-project/vllm) | API inference and self-hosted serving. Check cost/hardware first. |
+
+## Project starter: choose a task
+
+Use these pipeline tags with the Hub search example above:
+
+| Goal | Pipeline tag |
+|---|---|
+| Chat / text generation | text-generation |
+| Sentiment, spam, categories | text-classification |
+| Semantic search | feature-extraction |
+| Speech recognition | automatic-speech-recognition |
+| Speech generation | text-to-speech |
+| Image classification | image-classification |
+| Generate images | text-to-image |
+| Visual question answering | image-text-to-text |
+| Generate videos | text-to-video |
+
+## Documentation
+
+- [All Hugging Face docs](https://huggingface.co/docs)
+- [Course source](https://github.com/huggingface/course)
+- [Transformers task recipes](https://huggingface.co/docs/transformers/tasks)
+- [Hub SDK](https://huggingface.co/docs/huggingface_hub)
+- [Agents Course](https://huggingface.co/learn/agents-course/)
+
+For each new project: choose task → search model → check model card and license → test locally → benchmark and evaluate → deploy only when it works. For the 8 GB Mac, start with smaller models or quantized GGUFs; use free Colab when available for heavier experiments.
