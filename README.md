@@ -1,6 +1,38 @@
 # AI Engineering Toolkit
 
-A reusable AI engineering handbook for finding, selecting, evaluating and running models in new projects. Designed for humans and AI coding agents. Contributions are welcome.
+> **From project idea to an AI system you can actually test.**
+
+An agent-ready engineering handbook for choosing the right models, identifying useful AI capabilities, building a baseline, and evaluating the result before deployment.
+
+[![Python](https://img.shields.io/badge/Python-recipes-3776AB?logo=python&logoColor=white)](recipes/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ecosystem-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![AI Agents](https://img.shields.io/badge/AGENTS.md-ready-222222)](AGENTS.md)
+
+**[Quick start](#start-a-new-ai-project-in-60-seconds) · [Feature discovery](FEATURE_DISCOVERY.md) · [Model decisions](MODEL_DECISION.md) · [Recipes](recipes/) · [Library catalog](#hugging-face-engineering-library-map)**
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Project brief or existing code] --> B[Identify valuable AI capabilities]
+    B --> C[Compare models and architecture]
+    C --> D[Build a lightweight baseline]
+    D --> E[Evaluate quality, latency and cost]
+    E --> F{Meets requirements?}
+    F -->|Yes| G[Integrate and deploy]
+    F -->|No| C
+```
+
+| Start here | What you get |
+|:---|:---|
+| [PROJECT_BRIEF.md](PROJECT_BRIEF.md) | Turn a raw idea into clear engineering requirements. |
+| [FEATURE_DISCOVERY.md](FEATURE_DISCOVERY.md) | Find high-value AI upgrades for an existing application. |
+| [AGENTS.md](AGENTS.md) | Give a coding assistant a model-selection and evaluation workflow. |
+| [MODEL_DECISION.md](MODEL_DECISION.md) | Preserve model comparisons, trade-offs, and evaluation evidence. |
+| [recipes/](recipes/) | Small code examples you can adapt, with verification status. |
+
+**Philosophy:** choose the smallest model or simplest approach that solves the real problem. Measure before scaling. Document the decisions, not just the code.
+
 
 **Using this repository with an AI assistant:** Share the repository and ask: “Read [AGENTS.md](AGENTS.md) first. Given my project requirements, recommend a model and explain trade-offs. Use the model catalog below, verify current model cards, and provide a minimal reproducible starter.”
 
@@ -141,3 +173,7 @@ Use these pipeline tags with the Hub search example above:
 - [Agents Course](https://huggingface.co/learn/agents-course/)
 
 For each new project: choose task → search model → check model card and license → test locally → benchmark and evaluate → deploy only when it works. For machines with 8 GB RAM, start with smaller models or quantized GGUFs; use free Colab when available for heavier experiments.
+
+## Contributing
+
+Useful contributions include task recipes, reproducible model comparisons, evaluation cases and clearer explanations. Cite official sources, disclose what you tested, and keep changes focused. Do not submit model weights, secrets or private datasets.
