@@ -14,6 +14,14 @@ A reusable AI engineering handbook for finding, selecting, evaluating and runnin
 | [LLM Course](https://huggingface.co/learn/llm-course/) | Learn the concepts and follow the chapters. |
 | [Course notebooks](https://github.com/huggingface/notebooks) | Run the course code in Colab. |
 
+## Existing tools to build on
+
+- [Hugging Face Skills](https://github.com/huggingface/skills) — official reusable agent skills; use these for supported Hub, training, evaluation and deployment workflows instead of reinventing them.
+- [Hugging Face Best Model Finder](https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md) — model discovery and benchmark-based comparison.
+- [llmfit](https://github.com/AlexsJones/llmfit) — estimates which local LLMs fit the available hardware.
+
+This handbook complements these tools with a concise project decision workflow, documented choices and reproducible examples. It is not a replacement for official tools or a claim that model selection is new.
+
 ## Choose a model for a project
 
 1. Identify the task: text generation, classification, embeddings, speech or images.
