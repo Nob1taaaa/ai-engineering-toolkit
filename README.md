@@ -10,6 +10,32 @@ An agent-ready engineering handbook for choosing the right models, identifying u
 
 **[Quick start](#start-a-new-ai-project-in-60-seconds) · [Feature discovery](FEATURE_DISCOVERY.md) · [Model decisions](MODEL_DECISION.md) · [Recipes](recipes/) · [Library catalog](#hugging-face-engineering-library-map)**
 
+## Toolkit at a glance
+
+```mermaid
+flowchart TD
+    A["Your project idea or existing code"] --> B["Discover and select<br/>Hub, model cards, datasets, Spaces"]
+    B --> C["Build a baseline<br/>Tokenizers, Transformers, Diffusers<br/>Text, vision, audio, image and video"]
+    C --> D{"What does your project need?"}
+    D -->|"Own knowledge"| E["Embeddings and RAG<br/>Sentence Transformers"]
+    D -->|"Adapt the model"| F["Fine-tuning<br/>Datasets, PEFT, LoRA, TRL, Accelerate"]
+    D -->|"Tools and actions"| G["AI agents<br/>smolagents"]
+    D -->|"Baseline is enough"| H["Evaluate<br/>Evaluate, LightEval<br/>Quality, latency, memory and cost"]
+    E --> H
+    F --> H
+    G --> H
+    H --> I["Optimize and package<br/>Optimum, quantization, safetensors or GGUF"]
+    I --> J["Deploy and integrate<br/>Gradio, Spaces, Inference Providers<br/>vLLM or llama.cpp"]
+    classDef core fill:#1e3a5f,color:#ffffff,stroke:#60a5fa
+    classDef option fill:#5b3d14,color:#ffffff,stroke:#fbbf24
+    classDef result fill:#14532d,color:#ffffff,stroke:#4ade80
+    class A,B,C,D core
+    class E,F,G option
+    class H,I,J result
+```
+
+**Read the map, then choose only the branches your project needs.** Fine-tuning, retrieval and agents are optional techniques, not mandatory steps. The [library catalog](#hugging-face-engineering-library-map) links to the tools; [Feature discovery](FEATURE_DISCOVERY.md) and [Model decisions](MODEL_DECISION.md) help you decide what to use. The first working recipe is sentiment classification; other capabilities are reference paths, not yet tested recipes.
+
 ## How it works
 
 ```mermaid
