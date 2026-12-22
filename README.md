@@ -93,6 +93,26 @@ for model in api.list_models(filter="text-classification", limit=5):
     print(model.id)
 ```
 
+## Inside a Transformer pipeline
+
+```mermaid
+flowchart LR
+    T["Raw text"] --> TK["Tokenizer"]
+    TK --> I["Token IDs + attention mask"]
+    subgraph M["Full model"]
+        direction LR
+        E["Embeddings"] --> L["Transformer layers<br/>Attention + feed-forward"]
+        L --> H["Contextual hidden states"]
+        H --> HD["Task-specific head"]
+    end
+    I --> E
+    HD --> S["Logits / raw scores"]
+    S --> P["Softmax + label mapping"]
+    P --> O["Final prediction"]
+```
+
+This diagram shows a classifier. Text-generation models use a language-model head to predict the next token, repeat generation, and decode token IDs into text. The tokenizer is outside the model, and the output processing depends on the task.
+
 ## Working example: behind the pipeline
 
 Install: `pip install transformers torch huggingface_hub`
