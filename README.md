@@ -4,6 +4,10 @@ A reusable AI engineering handbook for finding, selecting, evaluating and runnin
 
 **Using this repository with an AI assistant:** Share the repository and ask: “Read [AGENTS.md](AGENTS.md) first. Given my project requirements, recommend a model and explain trade-offs. Use the model catalog below, verify current model cards, and provide a minimal reproducible starter.”
 
+## Upgrade an existing project
+
+Already have a website, dashboard, app or API? Use [FEATURE_DISCOVERY.md](FEATURE_DISCOVERY.md) with its README/source tree. The assistant will identify useful AI features, compare implementation options, recommend the best next experiment and explain how to measure its value.
+
 ## Start a new AI project in 60 seconds
 
 1. Copy [PROJECT_BRIEF.md](PROJECT_BRIEF.md) into your preferred AI assistant and fill in your project constraints.
