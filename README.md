@@ -4,6 +4,24 @@ A reusable AI engineering handbook for finding, selecting, evaluating and runnin
 
 **Using this repository with an AI assistant:** Share the repository and ask: “Read [AGENTS.md](AGENTS.md) first. Given my project requirements, recommend a model and explain trade-offs. Use the model catalog below, verify current model cards, and provide a minimal reproducible starter.”
 
+## Start a new AI project in 60 seconds
+
+1. Copy [PROJECT_BRIEF.md](PROJECT_BRIEF.md) into your preferred AI assistant and fill in your project constraints.
+2. Tell the assistant to read [AGENTS.md](AGENTS.md), then propose an architecture and compare models with verified sources.
+3. Save the recommendation in [MODEL_DECISION.md](MODEL_DECISION.md). Record why you picked it and what to evaluate.
+4. Run a small baseline before building the product.
+
+```bash
+git clone https://github.com/Nob1taaaa/ai-engineering-toolkit.git
+cd ai-engineering-toolkit
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python recipes/sentiment_pipeline.py
+```
+
+This CPU example downloads a pretrained model (about 268 MB). No API key or hosted inference service is required. The core inference was verified in Colab; the standalone script is provided for reuse.
+
 ## Official Hugging Face repositories
 
 | Repository | Use it for |
