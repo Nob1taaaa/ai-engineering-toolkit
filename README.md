@@ -12,7 +12,7 @@ An agent-ready engineering handbook for choosing the right models, identifying u
 
 ## Toolkit at a glance
 
-![AI Engineering Toolkit capability map: model discovery, inference, fine-tuning, RAG and agents, evaluation, and deployment](assets/toolkit-map.svg)
+![AI Engineering Toolkit capability map: model discovery, inference, fine-tuning, RAG and agents, evaluation, and deployment](assets/toolkit-architecture.svg)
 
 **Choose only the capabilities your project needs.** Fine-tuning, retrieval and agents are optional techniques, not mandatory steps. The [library catalog](#hugging-face-engineering-library-map) links to the tools; [Feature discovery](FEATURE_DISCOVERY.md) and [Model decisions](MODEL_DECISION.md) help you decide what to use. The first working recipe is sentiment classification; other capabilities are reference paths, not yet tested recipes.
 
