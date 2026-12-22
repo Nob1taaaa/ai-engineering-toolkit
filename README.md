@@ -32,6 +32,14 @@ Study path: model + harness → tool calling → state and memory → planning �
 
 **Engineering principle:** start with a single bounded agent or deterministic workflow; add other agents only when specialization, independent tasks, or measured performance justify the extra coordination. The notebook's provider-backed code samples are educational reference recipes, not production-tested implementations.
 
+### System Design & AI systems
+
+🏗️ **[System Design Interview Notebook (PDF)](docs/System-Design-Interview-Notebook.pdf)** — 50 printable pages, 49 architecture visuals, 96 interview Q&A, 5 code cards and clickable references.
+
+Study path: requirements and estimates → network and APIs → database, consistency and caching → queues, reliability, security and observability → industry cases (IRCTC-like booking, Zomato tracking, UPI-like payments, Netflix CDN, Black Friday and startup scaling) → LLM inference serving, RAG and agent systems.
+
+[System Design Primer](https://github.com/donnemartin/system-design-primer) · [Google SRE monitoring](https://sre.google/sre-book/monitoring-distributed-systems/) · [OWASP API security](https://owasp.org/www-project-api-security/). Company examples distinguish publicly documented practices from illustrative interview designs.
+
 ## Toolkit at a glance
 
 ![AI Engineering Toolkit capability map: model discovery, inference, fine-tuning, RAG and agents, evaluation, and deployment](assets/toolkit-architecture.svg)
