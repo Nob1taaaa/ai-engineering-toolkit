@@ -10,9 +10,27 @@ An agent-ready engineering handbook for choosing the right models, identifying u
 
 **[Quick start](#start-a-new-ai-project-in-60-seconds) · [Feature discovery](FEATURE_DISCOVERY.md) · [Model decisions](MODEL_DECISION.md) · [Recipes](recipes/) · [Library catalog](#hugging-face-engineering-library-map)**
 
-## Interview notebook
+## Interview notebooks
+
+### LLMs & Hugging Face
 
 📖 **[Hugging Face AI Engineering Interview Notebook (PDF)](docs/Hugging-Face-Interview-Notebook.pdf)** — 25 printable pages with illustrated notes, diagrams, Python reference recipes, 46 interview questions, worked metrics, and clickable official references.
+
+### AI Agents & orchestration
+
+🤖 **[AI Agents Interview Notebook (PDF)](docs/AI-Agents-Interview-Notebook.pdf)** — 25 printable pages with architecture sketches, memory cues, 48 interview Q&A, Python reference recipes, and official documentation links.
+
+Study path: model + harness → tool calling → state and memory → planning → multi-agent patterns → MCP → approvals, evaluation and deployment. A separate NVIDIA NOCA case study connects the theory to a real computer-use agent system.
+
+| Reference | Use it for |
+|:---|:---|
+| [LangChain](https://github.com/langchain-ai/langchain) · [Agents docs](https://docs.langchain.com/oss/python/langchain/agents) | Model/tool integration and standard agent loops. |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful graphs, routing, persistence and durable workflows. |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Typed agents, tools, validated outputs and evaluations. |
+| [MCP](https://github.com/modelcontextprotocol) | Standard protocol for connecting applications to external capabilities. |
+| [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) · [Agent architecture](https://docs.nvidia.com/noca/docs/how-it-works/agent) | Research-grade computer-use agent, roles, sandbox, model router and controllers. |
+
+**Engineering principle:** start with a single bounded agent or deterministic workflow; add other agents only when specialization, independent tasks, or measured performance justify the extra coordination. The notebook's provider-backed code samples are educational reference recipes, not production-tested implementations.
 
 ## Toolkit at a glance
 
