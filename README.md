@@ -10,6 +10,10 @@ An agent-ready engineering handbook for choosing the right models, identifying u
 
 **[Quick start](#start-a-new-ai-project-in-60-seconds) · [Feature discovery](FEATURE_DISCOVERY.md) · [Model decisions](MODEL_DECISION.md) · [Recipes](recipes/) · [Library catalog](#hugging-face-engineering-library-map)**
 
+## Interview notebook
+
+📖 **[Hugging Face AI Engineering Interview Notebook (PDF)](docs/Hugging-Face-Interview-Notebook.pdf)** — 25 printable pages with illustrated notes, diagrams, Python reference recipes, 46 interview questions, worked metrics, and clickable official references.
+
 ## Toolkit at a glance
 
 ![AI Engineering Toolkit capability map: model discovery, inference, fine-tuning, RAG and agents, evaluation, and deployment](assets/toolkit-architecture.svg)
