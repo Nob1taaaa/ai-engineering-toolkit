@@ -30,4 +30,6 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m unittest -v
       - run: python agentlab.py
+      - run: python demo.py --export "$RUNNER_TEMP/replay.html"
+      - run: cmp replay.html "$RUNNER_TEMP/replay.html"
       - run: python benchmark.py --repeat 10
