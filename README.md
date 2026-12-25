@@ -10,6 +10,10 @@ An agent-ready engineering handbook for choosing the right models, identifying u
 
 **[Quick start](#start-a-new-ai-project-in-60-seconds) · [Feature discovery](FEATURE_DISCOVERY.md) · [Model decisions](MODEL_DECISION.md) · [Recipes](recipes/) · [Library catalog](#hugging-face-engineering-library-map)**
 
+## Flagship implementation: AI Agent Reliability Lab
+
+**[Explore the working lab](reliability-lab/)** — a dependency-free Python fault-injection harness for tool calling, timeouts, idempotency, retries, protocol validation and recovery. Includes 22 regression tests, 14 scripted scenarios and reproducible local benchmarks.
+
 ## Interview notebooks (separate repository)
 
 All three PDFs are now stored together in [AI Engineering Interview Notes](https://github.com/Nob1taaaa/ai-engineering-interview-notes). This Toolkit contains the project code, recipes and engineering workflow.

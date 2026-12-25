@@ -1,0 +1,33 @@
+name: Agent Reliability Lab
+on:
+  pull_request:
+    paths:
+      - "reliability-lab/**"
+      - ".github/workflows/agent-reliability-lab.yml"
+  push:
+    branches: [main]
+    paths:
+      - "reliability-lab/**"
+      - ".github/workflows/agent-reliability-lab.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12"]
+    defaults:
+      run:
+        working-directory: reliability-lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest -v
+      - run: python agentlab.py
+      - run: python benchmark.py --repeat 10
