@@ -16,15 +16,15 @@ An agent-ready engineering handbook for choosing the right models, identifying u
 
 ## Interview notebooks (separate repository)
 
-All three PDFs are now stored together in [AI Engineering Interview Notes](https://github.com/Nob1taaaa/ai-engineering-interview-notes). This Toolkit contains the project code, recipes and engineering workflow.
+All three PDFs are now stored together in [AI Engineering Interview Notes](https://github.com/tashudev/ai-engineering-interview-notes). This Toolkit contains the project code, recipes and engineering workflow.
 
 ### LLMs & Hugging Face
 
-📖 **[Hugging Face AI Engineering Interview Notebook (PDF)](https://github.com/Nob1taaaa/ai-engineering-interview-notes/blob/main/Hugging-Face-Interview-Notebook.pdf)** — 25 printable pages with illustrated notes, diagrams, Python reference recipes, 46 interview questions, worked metrics, and clickable official references.
+📖 **[Hugging Face AI Engineering Interview Notebook (PDF)](https://github.com/tashudev/ai-engineering-interview-notes/blob/main/Hugging-Face-Interview-Notebook.pdf)** — 25 printable pages with illustrated notes, diagrams, Python reference recipes, 46 interview questions, worked metrics, and clickable official references.
 
 ### AI Agents & orchestration
 
-🤖 **[AI Agents Interview Notebook (PDF)](https://github.com/Nob1taaaa/ai-engineering-interview-notes/blob/main/AI-Agents-Interview-Notebook.pdf)** — 25 printable pages with architecture sketches, memory cues, 48 interview Q&A, Python reference recipes, and official documentation links.
+🤖 **[AI Agents Interview Notebook (PDF)](https://github.com/tashudev/ai-engineering-interview-notes/blob/main/AI-Agents-Interview-Notebook.pdf)** — 25 printable pages with architecture sketches, memory cues, 48 interview Q&A, Python reference recipes, and official documentation links.
 
 Study path: model + harness → tool calling → state and memory → planning → multi-agent patterns → MCP → approvals, evaluation and deployment. A separate NVIDIA NOCA case study connects the theory to a real computer-use agent system.
 
@@ -40,7 +40,7 @@ Study path: model + harness → tool calling → state and memory → planning �
 
 ### System Design & AI systems
 
-🏗️ **[System Design Interview Notebook (PDF)](https://github.com/Nob1taaaa/ai-engineering-interview-notes/blob/main/System-Design-Interview-Notebook.pdf)** — 50 printable pages, 49 architecture visuals, 96 interview Q&A, 5 code cards and clickable references.
+🏗️ **[System Design Interview Notebook (PDF)](https://github.com/tashudev/ai-engineering-interview-notes/blob/main/System-Design-Interview-Notebook.pdf)** — 50 printable pages, 49 architecture visuals, 96 interview Q&A, 5 code cards and clickable references.
 
 Study path: requirements and estimates → network and APIs → database, consistency and caching → queues, reliability, security and observability → industry cases (IRCTC-like booking, Zomato tracking, UPI-like payments, Netflix CDN, Black Friday and startup scaling) → LLM inference serving, RAG and agent systems.
 
@@ -90,7 +90,7 @@ Already have a website, dashboard, app or API? Use [FEATURE_DISCOVERY.md](FEATUR
 4. Run a small baseline before building the product.
 
 ```bash
-git clone https://github.com/Nob1taaaa/ai-engineering-toolkit.git
+git clone https://github.com/tashudev/ai-engineering-toolkit.git
 cd ai-engineering-toolkit
 python -m venv .venv
 source .venv/bin/activate
